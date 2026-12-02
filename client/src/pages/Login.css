@@ -1,0 +1,133 @@
+
+.login-page {
+  min-height: 100vh;
+  padding: 25px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e9f5e8, #f7faf5);
+  font-family: Arial, sans-serif;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(25, 70, 35, 0.12);
+}
+
+.login-brand {
+  display: block;
+  margin-bottom: 28px;
+  color: #287b40;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-card h1 {
+  margin-bottom: 10px;
+  color: #1c462b;
+  font-size: 30px;
+}
+
+.login-subtitle {
+  margin-bottom: 28px;
+  color: #718075;
+  line-height: 1.6;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  margin-bottom: 9px;
+  color: #34483a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 22px;
+  border: 1px solid #d8e2d9;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #32834a;
+  box-shadow: 0 0 0 3px rgba(50, 131, 74, 0.1);
+}
+
+.login-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background: #287b40;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #174d2a;
+}
+
+.login-message {
+  margin-bottom: 15px;
+  color: #287b40;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.login-register {
+  margin-top: 25px;
+  color: #718075;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-register-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 13px;
+}
+
+.login-register-links a {
+  color: #287b40;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-back {
+  display: block;
+  margin-top: 25px;
+  color: #287b40;
+  text-align: center;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+@media (max-width: 500px) {
+  .login-card {
+    padding: 28px 22px;
+  }
+
+  .login-card h1 {
+    font-size: 25px;
+  }
+}

@@ -1,0 +1,172 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.enquiry-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f8f3;
+  font-family: Arial, sans-serif;
+}
+
+.enquiry-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.enquiry-brand {
+  color: #237a3b;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.enquiry-navbar div {
+  display: flex;
+  gap: 25px;
+}
+
+.enquiry-navbar div a {
+  color: #344b38;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.enquiry-navbar div a:hover {
+  color: #25833d;
+}
+
+.enquiry-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 20px;
+}
+
+.enquiry-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.enquiry-tag {
+  color: #27823f;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.enquiry-card h1 {
+  margin: 12px 0;
+  color: #216b35;
+  font-size: 30px;
+}
+
+.enquiry-subtitle {
+  margin-bottom: 25px;
+  color: #718074;
+  line-height: 1.6;
+}
+
+.enquiry-product {
+  padding: 15px;
+  margin-bottom: 25px;
+  background: #eaf5e9;
+  border-radius: 7px;
+  color: #286d39;
+}
+
+.enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.enquiry-card label {
+  color: #354b39;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.enquiry-card input,
+.enquiry-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5dfd5;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  outline: none;
+}
+
+.enquiry-card input:focus,
+.enquiry-card textarea:focus {
+  border-color: #348b48;
+  box-shadow: 0 0 0 2px rgba(52, 139, 72, 0.12);
+}
+
+.enquiry-card textarea {
+  resize: vertical;
+}
+
+.enquiry-status {
+  margin: 5px 0;
+  color: #25813c;
+  font-weight: 600;
+}
+
+.enquiry-card button {
+  padding: 14px;
+  margin-top: 10px;
+  background: #27823f;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.enquiry-card button:hover {
+  background: #1c6530;
+}
+
+.enquiry-back {
+  display: inline-block;
+  margin-top: 22px;
+  color: #27823f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.enquiry-footer {
+  padding: 22px;
+  background: #174d2b;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .enquiry-navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .enquiry-card {
+    padding: 23px;
+  }
+
+  .enquiry-card h1 {
+    font-size: 25px;
+  }
+}

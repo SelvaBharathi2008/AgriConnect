@@ -1,0 +1,266 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.farmer-dashboard {
+  min-height: 100vh;
+  background: #f5f8f3;
+  color: #263b2b;
+  font-family: Arial, sans-serif;
+}
+
+.farmer-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.farmer-brand {
+  color: #237a3b;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.farmer-nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.farmer-nav-links a {
+  color: #344b38;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.farmer-nav-links a:hover {
+  color: #25833d;
+}
+
+.farmer-welcome {
+  padding: 55px 7%;
+  background: linear-gradient(120deg, #176b36, #65a84e);
+  color: white;
+}
+
+.farmer-welcome span {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.farmer-welcome h1 {
+  margin: 12px 0;
+  font-size: 38px;
+}
+
+.farmer-welcome p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.farmer-dashboard-content {
+  width: 86%;
+  max-width: 1200px;
+  margin: 35px auto;
+}
+
+.farmer-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.farmer-stat-card {
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #3b914d;
+}
+
+.farmer-stat-card h3 {
+  margin: 0;
+  color: #25813c;
+  font-size: 32px;
+}
+
+.farmer-stat-card p {
+  margin-bottom: 0;
+  color: #68766b;
+}
+
+.add-product-section,
+.farmer-products-section {
+  padding: 30px;
+  margin-bottom: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.add-product-section h2,
+.farmer-products-section h2 {
+  margin-top: 0;
+  color: #216b35;
+}
+
+.add-product-section > p {
+  color: #718074;
+  margin-bottom: 25px;
+}
+
+.add-product-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.farmer-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.farmer-form-group label {
+  font-weight: 600;
+  color: #354b39;
+}
+
+.farmer-form-group input,
+.farmer-form-group select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5dfd5;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+.farmer-form-group input:focus,
+.farmer-form-group select:focus {
+  border-color: #348b48;
+  box-shadow: 0 0 0 2px rgba(52, 139, 72, 0.12);
+}
+
+.farmer-message {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #25813c;
+  font-weight: 600;
+}
+
+.add-product-button {
+  grid-column: 1 / -1;
+  padding: 14px;
+  background: #27823f;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-product-button:hover {
+  background: #1c6530;
+}
+
+.farmer-products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.farmer-product-card {
+  padding: 22px;
+  border: 1px solid #e0e9df;
+  border-radius: 10px;
+  background: #fbfdfb;
+}
+
+.farmer-product-card > span {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #e5f4e6;
+  color: #26763a;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.farmer-product-card h3 {
+  color: #286d39;
+  margin: 15px 0;
+}
+
+.farmer-product-card p {
+  color: #68766b;
+  margin: 9px 0;
+}
+
+.delete-product-button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: #fff0ef;
+  color: #c0392b;
+  border: 1px solid #f1c4c0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.delete-product-button:hover {
+  background: #fce0dd;
+}
+
+.farmer-footer {
+  padding: 25px;
+  background: #174d2b;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .farmer-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .farmer-navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .farmer-nav-links {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .farmer-welcome h1 {
+    font-size: 29px;
+  }
+
+  .farmer-stats,
+  .add-product-form,
+  .farmer-products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .farmer-dashboard-content {
+    width: 92%;
+  }
+
+  .add-product-section,
+  .farmer-products-section {
+    padding: 20px;
+  }
+}
